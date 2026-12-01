@@ -1,0 +1,14 @@
+﻿global using Microsoft.Extensions.Logging;
+global using UraniumUI.Pages;
+global using CommunityToolkit.Mvvm.ComponentModel;
+global using CommunityToolkit.Mvvm.Input;
+global using CommunityToolkit.Maui.Views;
+global using System.Collections.ObjectModel;
+global using AudioPlayer.ViewModels;
+global using CommunityToolkit.Maui;
+global using CommunityToolkit.Mvvm.Messaging;
+global using CommunityToolkit.Maui.Core;
+global using CommunityToolkit.Mvvm.Messaging.Messages;
+global using AudioPlayer.Interfaces;
+global using AudioPlayer.Messages;
+global using AudioPlayer.Model;
